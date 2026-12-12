@@ -4,13 +4,13 @@ wip :p
  <div align="center">
 
  <p style="white-space: pre-wrap; line-height: 1.8;">
-${\color{#FFFFFF}\text{ ྀ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄　　jανi　 ”}}$
+${\color{#F4F4F4}\text{ ྀ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄　　jανi　 ”}}$
 
-${\color{#FFFFFF}\text{“　  ɪsғᴘ-ᴛ}}$ ${\color{#FFFFFF}\text{　...}}$ ⠀ ${\color{#FFFFFF}\text{ єѕραñol　/　englιѕн　꒱}}$
+${\color{#E8E8E8}\text{“　  ɪsғᴘ-ᴛ}}$ ${\color{#E8E8E8}\text{　...}}$ ⠀ ${\color{#E8E8E8}\text{ єѕραñol　/　englιѕн　꒱}}$
 
-${\color{#FFFFFF}\text{non-sнιρρer}}$ ⠀ 　<img src="https://github.com/user-attachments/assets/5d1d179b-cbe8-4e58-80ef-93cc8c90712a" />　　 ${\color{#FFFFFF}\text{non-уυмe}}$
+${\color{#D4D4D4}\text{non-sнιρρer}}$ ⠀ 　<img src="https://github.com/user-attachments/assets/5d1d179b-cbe8-4e58-80ef-93cc8c90712a" />　　 ${\color{#D4D4D4}\text{non-уυмe}}$
 
-${\color{#FFFFFF}\text{　 ѕυѕρєcted　neυrσ　 ”}}$
+${\color{#C1BDBD}\text{　 ѕυѕρєcted　neυrσ　 ”}}$
 
 <br>
 <p align="center">
