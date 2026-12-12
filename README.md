@@ -1,8 +1,9 @@
 <br><p align="center">![Visitors](https://api.visitorbadge.io/api/visitors?path=mellowedpetrichor%2Fmellowedpetrichor&label=%E2%9D%A4%EF%B8%8E&labelColor=%23c1bdbd&countColor=%23555555&style=plastic)
 <p align="center"> <img src="https://github.com/user-attachments/assets/596837b3-02e3-4f31-b5cf-d7d7f3cb46a8" width="236" height="236" />
- 
+
  <div align="center">
- 
+
+ <br>
  <p style="white-space: pre-wrap; line-height: 1.8;">
 ${\color{#F4F4F4}\text{ ྀ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄　　jανi　 ”}}$
 
