@@ -11,6 +11,8 @@ ${\color{#D4D4D4}\text{non-sнιρρer}}$ ⠀ 　<img src="https://github.com/us
 
 ${\color{#C1BDBD}\text{　 ѕυѕρєcted　neυrσ　 ”}}$
 
+<br><p align="center">![Visitors](https://api.visitorbadge.io/api/visitors?path=mellowedpetrichor%2Fmellowedpetrichor&label=%E2%9D%A4%EF%B8%8E&labelColor=%23c1bdbd&countColor=%23555555&style=plastic)
+ 
 <br>
 <p align="center">
   <a href="https://mellowedpetrichor.straw.page"><img src="https://github.com/user-attachments/assets/4c3a41f9-351f-49e0-bf1e-bb5931b783c4" width="150" alt="Link 1"></a>
