@@ -1,5 +1,5 @@
 wip :p
-<p align="center"> <img src="https://github.com/user-attachments/assets/ea419463-1a1f-4b71-9b3e-63f674b8bdb2" width="336" height="336" />
+<p align="center"> <img src="https://github.com/user-attachments/assets/ea419463-1a1f-4b71-9b3e-63f674b8bdb2" width="436" height="436" />
 
  <div align="center">
 
