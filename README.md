@@ -4,4 +4,4 @@ wip :p
  <div align="center">
 
  <p style="white-space: pre-wrap; line-height: 1.8;">
-${\color{#EAEAEA}\text{ ྀི　　javi}　𓏼}$ ⠀ 
+${\color{#EAEAEA}\text{ ྀ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄　　javi}　𓏼}$ ⠀ 
