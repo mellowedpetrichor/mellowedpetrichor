@@ -9,3 +9,5 @@ ${\color{#FFFFFF}\text{ ྀ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄　　jανi　 ”}}$
 ${\color{#FFFFFF}\text{“　  ɪsғᴘ-ᴛ}}$ ${\color{#FFFFFF}\text{　...}}$ ⠀ ${\color{#FFFFFF}\text{ єѕραñol　/　englιѕн　꒱}}$
 
 ${\color{#FFFFFF}\text{non-sнιρρer}}$ ⠀ ${\color{#FFFFFF}\text{　₊ ཐི༏ཋྀ󠀮 ⠀ }}$ ⠀ ${\color{#FFFFFF}\text{non-уυмe}}$
+
+${\color{#FFFFFF}\text{　 ѕυѕρєcted　neυrσ　 ”}}$
