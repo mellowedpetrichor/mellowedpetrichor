@@ -1,3 +1,4 @@
+<br><p align="center">![Visitors](https://api.visitorbadge.io/api/visitors?path=mellowedpetrichor%2Fmellowedpetrichor&label=%E2%9D%A4%EF%B8%8E&labelColor=%23c1bdbd&countColor=%23555555&style=plastic)
 <p align="center"> <img src="https://github.com/user-attachments/assets/596837b3-02e3-4f31-b5cf-d7d7f3cb46a8" width="236" height="236" />
  
  <div align="center">
@@ -10,8 +11,6 @@ ${\color{#E8E8E8}\text{“　  ɪsғᴘ-ᴛ}}$ ${\color{#E8E8E8}\text{　...}}$ 
 ${\color{#D4D4D4}\text{non-sнιρρer}}$ ⠀ 　<img src="https://github.com/user-attachments/assets/5d1d179b-cbe8-4e58-80ef-93cc8c90712a" />　　 ${\color{#D4D4D4}\text{non-уυмe}}$
 
 ${\color{#C1BDBD}\text{𓈒 ৎㅤㅤѕυѕρєcted　neυrσ　 ”}}$
-
-<br><p align="center">![Visitors](https://api.visitorbadge.io/api/visitors?path=mellowedpetrichor%2Fmellowedpetrichor&label=%E2%9D%A4%EF%B8%8E&labelColor=%23c1bdbd&countColor=%23555555&style=plastic)
  
 <br>
 <p align="center">
