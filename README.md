@@ -4,8 +4,8 @@ wip :p
  <div align="center">
 
  <p style="white-space: pre-wrap; line-height: 1.8;">
-${\color{#FFFFFF}\text{ ྀ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄　　javi　 ”}}$
+${\color{#FFFFFF}\text{ ྀ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄　　jανi　 ”}}$
 
-${\color{#FFFFFF}\text{“　  isfp-t}}$ ${\color{#FFFFFF}\text{　...}}$ ⠀ ${\color{#FFFFFF}\text{ español　/　english　꒱}}$
+${\color{#FFFFFF}\text{“　  ɪsғᴘ-ᴛ}}$ ${\color{#FFFFFF}\text{　...}}$ ⠀ ${\color{#FFFFFF}\text{ єѕραñol　/　englιѕн　꒱}}$
 
-${\color{#FFFFFF}\text{non-shipper　/　non-yume}}$ ⠀ ${\color{#FFFFFF}\text{　₊ ཐི༏ཋྀ󠀮}}$
+${\color{#FFFFFF}\text{non-sнιρρer　　non-уυмe}}$ ⠀ ${\color{#FFFFFF}\text{　₊ ཐི༏ཋྀ󠀮}}$
