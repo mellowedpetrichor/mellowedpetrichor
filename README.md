@@ -4,6 +4,10 @@ wip :p
  <div align="center">
 
  <p style="white-space: pre-wrap; line-height: 1.8;">
-${\color{#FFFFFF}\text{ ྀ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄　　javi}}$
+${\color{#FFFFFF}\text{ ྀ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄　　javi　 ”}}$
 
-${\color{#FFFFFF}\text{“　 español   ๋࣭   english }}$ ${\color{#FFFFFF}\text{◡◡}}$ ⠀ ${\color{#FFFFFF}\text{isfp-t}}$ 
+${\color{#FFFFFF}\text{“　  isfp-t}}$ ${\color{#FFFFFF}\text{　...}}$ ⠀ ${\color{#FFFFFF}\text{ español　/　english　꒱}}$
+
+${\color{#FFFFFF}\text{non-shipper　/　non-yume}}$ ⠀ ${\color{#FFFFFF}\text{　₊ ཐི༏ཋྀ󠀮}}$
+
+${\color{#FFFFFF}\text{lvl 19}}$
