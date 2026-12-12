@@ -8,7 +8,7 @@ ${\color{#FFFFFF}\text{ ྀ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄　　jανi　 ”}}$
 
 ${\color{#FFFFFF}\text{“　  ɪsғᴘ-ᴛ}}$ ${\color{#FFFFFF}\text{　...}}$ ⠀ ${\color{#FFFFFF}\text{ єѕραñol　/　englιѕн　꒱}}$
 
-${\color{#FFFFFF}\text{non-sнιρρer}}$ ⠀ ${\color{#FFFFFF}\text{　₊ ཐི༏ཋྀ󠀮 ⠀ }}$ ⠀ ${\color{#FFFFFF}\text{non-уυмe}}$
+${\color{#FFFFFF}\text{non-sнιρρer}}$ ⠀ <img src="https://github.com/user-attachments/assets/5d1d179b-cbe8-4e58-80ef-93cc8c90712a" /> ⠀ ${\color{#FFFFFF}\text{non-уυмe}}$
 
 ${\color{#FFFFFF}\text{　 ѕυѕρєcted　neυrσ　 ”}}$
 
