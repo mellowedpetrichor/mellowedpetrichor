@@ -5,3 +5,5 @@ wip :p
 
  <p style="white-space: pre-wrap; line-height: 1.8;">
 ${\color{#FFFFFF}\text{ ྀ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄　　javi}}$
+
+${\color{#FFFFFF}\text{ʿʿ　 español   ๋࣭   english }}$ ${\color{#FFFFFF}\text{◡◡}}$ ⠀ ${\color{#FFFFFF}\text{19   ̣̣̣　}}$ 
