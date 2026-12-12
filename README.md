@@ -9,5 +9,3 @@ ${\color{#FFFFFF}\text{ ྀ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄　　javi　 ”}}$
 ${\color{#FFFFFF}\text{“　  isfp-t}}$ ${\color{#FFFFFF}\text{　...}}$ ⠀ ${\color{#FFFFFF}\text{ español　/　english　꒱}}$
 
 ${\color{#FFFFFF}\text{non-shipper　/　non-yume}}$ ⠀ ${\color{#FFFFFF}\text{　₊ ཐི༏ཋྀ󠀮}}$
-
-${\color{#FFFFFF}\text{lvl 19}}$
