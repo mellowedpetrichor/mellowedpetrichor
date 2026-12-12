@@ -9,7 +9,7 @@ ${\color{#E8E8E8}\text{“　  ɪsғᴘ-ᴛ}}$ ${\color{#E8E8E8}\text{　...}}$ 
 
 ${\color{#D4D4D4}\text{non-sнιρρer}}$ ⠀ 　<img src="https://github.com/user-attachments/assets/5d1d179b-cbe8-4e58-80ef-93cc8c90712a" />　　 ${\color{#D4D4D4}\text{non-уυмe}}$
 
-${\color{#C1BDBD}\text{　 ѕυѕρєcted　neυrσ　 ”}}$
+${\color{#C1BDBD}\text{𓈒ৎ   ֹ ѕυѕρєcted　neυrσ　 ”}}$
 
 <br><p align="center">![Visitors](https://api.visitorbadge.io/api/visitors?path=mellowedpetrichor%2Fmellowedpetrichor&label=%E2%9D%A4%EF%B8%8E&labelColor=%23c1bdbd&countColor=%23555555&style=plastic)
  
