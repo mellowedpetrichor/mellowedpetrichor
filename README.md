@@ -6,4 +6,4 @@ wip :p
  <p style="white-space: pre-wrap; line-height: 1.8;">
 ${\color{#EAEAEA}\text{ ྀ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄　　javi}　𓏼}$ ⠀ 
 
-${\color{#C7C6C6}\text{　 she   ๋࣭   her }}$ 　　${\color{#C7C6C6}\text{◡◡}}$ 　　${\color{#C7C6C6}\text{19}}$ 
+${\color{#C7C6C6}\text{she / her}}$ ⠀ ${\color{#C7C6C6}\text{　♪　　   𓈒       ݁  }}$ ⠀ ${\color{#C7C6C6}\text{ lvl 19}}$
