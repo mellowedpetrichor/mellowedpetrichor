@@ -7,7 +7,7 @@
  <p style="white-space: pre-wrap; line-height: 1.8;">
 ${\color{#F4F4F4}\text{ ྀ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄　　jανi　 ”}}$
 
-${\color{#E8E8E8}\text{“　  ɪsғᴘ-ᴛ}}$ ${\color{#E8E8E8}\text{　...}}$ ⠀ ${\color{#E8E8E8}\text{ єѕραñσl　/　englιѕн　꒱}}$
+${\color{#E8E8E8}\text{“　  ɪsғᴘ-ᴛ}}$ ${\color{#E8E8E8}\text{　...}}$ ⠀ ${\color{#E8E8E8}\text{ eѕραñσl　/　englιѕн　꒱}}$
 
 ${\color{#D4D4D4}\text{nσn-sнιρρer}}$ ⠀ 　<img src="https://github.com/user-attachments/assets/5d1d179b-cbe8-4e58-80ef-93cc8c90712a" />　　 ${\color{#D4D4D4}\text{nσn-уυмe}}$
 
