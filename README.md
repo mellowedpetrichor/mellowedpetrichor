@@ -11,7 +11,7 @@ ${\color{#E8E8E8}\text{“　  ɪsғᴘ-ᴛ}}$ ${\color{#E8E8E8}\text{　...}}$ 
 
 ${\color{#D4D4D4}\text{nσn-sнιρρer}}$ ⠀ 　<img src="https://github.com/user-attachments/assets/5d1d179b-cbe8-4e58-80ef-93cc8c90712a" />　　 ${\color{#D4D4D4}\text{nσn-уυмe}}$
 
-${\color{#C1BDBD}\text{𓈒 ৎㅤㅤѕυѕρєcted　neυrσ　 ”}}$
+${\color{#C1BDBD}\text{𓈒 ৎㅤㅤѕυѕρected　neυrσ　 ”}}$
  
 <br>
 <p align="center">
