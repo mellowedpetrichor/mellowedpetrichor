@@ -21,5 +21,4 @@ ${\color{#C1BDBD}\text{𓈒 ৎㅤㅤѕυѕρected　neυrσ　 ”}}$
   <a href="https://listography.com/1135921481?m=0580652416"><img src="https://github.com/user-attachments/assets/6109ace2-43ef-41e1-b600-7ac7f6111fcb" width="150" alt="Link 3"></a>
   <img src="https://github.com/user-attachments/assets/145664fc-57fe-405b-a4ee-0ce156996c77" />
 
-<div align="center">
 【1】ㅤㅤㅤㅤㅤㅤㅤㅤ  【2】ㅤㅤㅤㅤㅤㅤㅤㅤ  【3】
