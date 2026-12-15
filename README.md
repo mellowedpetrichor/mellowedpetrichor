@@ -9,7 +9,7 @@ ${\color{#F4F4F4}\text{ ྀ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄　　jανi　 ”}}$
 
 ${\color{#E8E8E8}\text{“　  ɪsғᴘ-ᴛ}}$ ${\color{#E8E8E8}\text{　...}}$ ⠀ ${\color{#E8E8E8}\text{ eѕραñσl　/　englιѕн　꒱}}$
 
-${\color{#D4D4D4}\text{nσn-sнιρρer}}$ ⠀ 　<img src="https://github.com/user-attachments/assets/118e23ff-4a01-439f-91ec-bd3936c02af8" />　　 ${\color{#D4D4D4}\text{nσn-уυme}}$
+${\color{#D4D4D4}\text{nσn-sнιρρer}}$ ⠀ 　<img src="https://github.com/user-attachments/assets/426da4f6-d7d2-471f-9e98-46bad289ba50" />　　 ${\color{#D4D4D4}\text{nσn-уυme}}$
 
 ${\color{#C1BDBD}\text{𓈒 ৎㅤㅤѕυѕρected　neυrσ　 ”}}$
  
